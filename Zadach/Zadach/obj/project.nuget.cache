@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "HH9mbw145JY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\1\\source\\repos\\Zadach\\Zadach\\Zadach.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\1\\.nuget\\packages\\stub.system.data.sqlite.core.netframework\\1.0.119\\stub.system.data.sqlite.core.netframework.1.0.119.nupkg.sha512",
+    "C:\\Users\\1\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.119\\stub.system.data.sqlite.core.netstandard.1.0.119.nupkg.sha512",
+    "C:\\Users\\1\\.nuget\\packages\\system.data.sqlite.core\\1.0.119\\system.data.sqlite.core.1.0.119.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Пакет \"Stub.System.Data.SQLite.Core.NetFramework 1.0.119\" был восстановлен с помощью \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\", а не целевой платформы проекта \"net10.0-windows7.0\". Этот пакет может быть не полностью совместим с вашим проектом.",
+      "projectPath": "C:\\Users\\1\\source\\repos\\Zadach\\Zadach\\Zadach.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\1\\source\\repos\\Zadach\\Zadach\\Zadach.csproj",
+      "libraryId": "Stub.System.Data.SQLite.Core.NetFramework",
+      "targetGraphs": [
+        "net10.0-windows"
+      ]
+    }
+  ]
+}
